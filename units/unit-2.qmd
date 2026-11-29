@@ -1,0 +1,13 @@
+---
+title: "Unit 2: The Art of Cartography"
+---
+
+This unit turns to design: how color, shading, and symbols carry meaning, and how balance, aesthetics, labels, and type make a map clear and pleasing to read. It ends with Project 2, building a local map.
+
+The unit's modules are:
+
+- **Module 4: Colors, Shading, and Symbols**
+- **Module 5: Balance, Aesthetics, Labels and Type**
+- **Project 2: Building a Local Map**
+
+*Chapters for this unit are being written and will appear here as they are added.*

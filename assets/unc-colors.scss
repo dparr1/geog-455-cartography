@@ -1,0 +1,174 @@
+/*-- scss:defaults --*/
+
+// UNC-Chapel Hill brand colors, exactly as listed at
+// https://identity.unc.edu/brand/color/ (checked November 29, 2026).
+// Layered after sandstone (see the theme list in _quarto.yml), so these
+// replace Sandstone's own blues and grays.
+//
+// GEOG 455 follows UNC's color hierarchy: Carolina Blue, Navy and white
+// first, with secondary and supporting colors as accents. The top menu is
+// Old East (the warm gold of the cover dragon's wings) with Navy text, over
+// a Carolina Blue line. Headings and buttons are Navy, rules under section
+// headings are Carolina Blue, and the sidebar is Cloud.
+//
+// Contrast notes (WCAG 2.2 AA, which UNC follows for digital materials):
+// - Navy on Old East is 10.0:1 (top menu text).
+// - Bolin Creek on Old East is 5.6:1 (current page and hover in the top
+//   menu, which are also underlined, so they don't rely on color alone).
+// - Navy text on white is 14.5:1, and 13.2:1 on Cloud.
+// - Links use UNC's Hyperlink Blue (#007FAE, 4.5:1 on white), which UNC says
+//   to use on white only, so sidebar links use the body text color instead.
+// - Carolina Blue is used only for lines and highlights, never for body
+//   text (UNC allows it for text 24px and up, or 19px bold).
+
+// Primary colors.
+$unc-carolina-blue: #4B9CD3;
+$unc-navy: #13294B;
+$unc-white: #FFFFFF;
+// Secondary colors.
+$unc-bolin-creek: #2C5080;
+$unc-fordham-fountain: #B7D7ED;
+$unc-cloud: #EDF5FB;
+$unc-old-well-basin: #5B6670;
+$unc-flat-gray: #A2AAAD;
+$unc-cornerstone: #CFD3D5;
+$unc-franklin-fog: #ECEDED;
+// Supporting colors.
+$unc-clay: #E95550;
+$unc-polk-pathways: #FBC8B6;
+$unc-tulip-poplar: #FF9E1B;
+$unc-old-east: #FECF86;
+$unc-ginkgo: #FFD340;
+$unc-coastal-sand: #FFEEC2;
+$unc-piedmont-pine: #006D6A;
+$unc-dogwood: #B6DDC0;
+$unc-beautyberry: #9F237E;
+$unc-coneflower: #EBCAE1;
+$unc-mountain-dusk: #4E3C98;
+$unc-aster: #B1B8DD;
+// Web only.
+$unc-hyperlink-blue: #007FAE;
+
+// Bootstrap theme colors.
+$primary: $unc-navy;
+$secondary: $unc-old-well-basin;
+$info: $unc-carolina-blue;
+$success: $unc-piedmont-pine;
+$warning: $unc-tulip-poplar;
+$danger: $unc-clay;
+$light: $unc-cloud;
+$dark: $unc-navy;
+
+// Text. Body text stays near-black for readability; headings are Navy.
+$body-color: #212529;
+$headings-color: $unc-navy;
+$link-color: $unc-hyperlink-blue;
+$link-hover-color: $unc-navy;
+// Inline code (Bootstrap's default is pink); 7.4:1 on white.
+$code-color: $unc-beautyberry;
+
+// Top menu: Old East with Navy text; the current page and hover are
+// Bolin Creek and underlined.
+$navbar-bg: $unc-old-east;
+$navbar-fg: $unc-navy;
+$navbar-hl: $unc-bolin-creek;
+
+// Left sidebar: Cloud; the current page is Navy.
+$sidebar-bg: $unc-cloud;
+$sidebar-fg: #212529;
+$sidebar-hl: $unc-navy;
+
+// Callout bars and icons.
+$callout-color-note: $unc-carolina-blue;
+$callout-color-tip: $unc-piedmont-pine;
+$callout-color-important: $unc-beautyberry;
+$callout-color-caution: $unc-tulip-poplar;
+$callout-color-warning: $unc-clay;
+
+/*-- scss:rules --*/
+
+// A Carolina Blue line under the Old East top menu.
+.navbar {
+  border-bottom: 4px solid $unc-carolina-blue;
+}
+
+// Current page and hover in the top menu: underlined as well as colored.
+.navbar .nav-link.active,
+.navbar .nav-link:hover,
+.navbar .nav-link:focus-visible {
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 6px;
+}
+.navbar .nav-link.active {
+  font-weight: 700;
+}
+
+// Carolina Blue rule under section headings.
+#quarto-content h2,
+#quarto-content .h2 {
+  border-bottom-color: $unc-carolina-blue;
+}
+
+// Left Navy bar on block quotes.
+.blockquote,
+blockquote {
+  border-left-color: $unc-navy;
+}
+
+// Current sidebar page: bold, with a Navy marker.
+.sidebar-item .sidebar-link.active {
+  font-weight: 700;
+  box-shadow: inset 3px 0 0 $unc-navy;
+  padding-left: 0.4rem;
+}
+
+// Title-block breadcrumbs sit on a light panel: keep them readable.
+.quarto-title-breadcrumbs .breadcrumb-item a {
+  color: $unc-navy;
+}
+
+::selection {
+  background: $unc-fordham-fountain;
+  color: $unc-navy;
+}
+
+// "Did you know..?" boxes for interesting facts. In a chapter:
+//
+//   ::: {.callout-note .did-you-know appearance="simple" icon=false}
+//   ## Did you know..?
+//
+//   The fact.
+//   :::
+//
+// An Old East bar and a Coastal Sand panel, with a light bulb before the
+// title. (In the PDF it prints as an ordinary note box.)
+.callout.did-you-know {
+  border-left-color: $unc-old-east !important;
+  background-color: rgba($unc-coastal-sand, 0.6);
+}
+.callout.did-you-know .callout-title-container,
+.callout.did-you-know .callout-header,
+.callout.did-you-know > .callout-body > strong:first-child {
+  color: $unc-navy;
+  font-weight: 700;
+}
+.callout.did-you-know .callout-title-container::before {
+  content: "\1F4A1"; // light bulb
+  margin-right: 0.4em;
+}
+
+// Wide tables scroll sideways inside their own box on phones, instead of
+// making the whole page scroll (WCAG 1.4.10 Reflow).
+.quarto-float-tbl > div:has(> table) {
+  overflow-x: auto;
+}
+
+// Long bare URLs (Further reading) wrap, and self-check dropdowns with long
+// answers shrink, instead of widening the page.
+#quarto-document-content a {
+  overflow-wrap: anywhere;
+}
+.webex-select {
+  max-width: 100%;
+}

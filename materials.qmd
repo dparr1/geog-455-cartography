@@ -1,0 +1,101 @@
+# Course resources {.unnumbered}
+
+<!--
+  From the "Fall 2026 GEOG 455 Course Resources" Google Doc (revision
+  10/13/2026). Update the tables here when the doc changes.
+-->
+
+Assignments, slides, readings, and quizzes are on **Canvas**. This page collects the course staff, class meetings, the class schedule, and assignment deadlines in one place. Dates are subject to change; changes are announced in class, on Canvas, and on Teams.
+
+## Course staff and office hours
+
+<!-- Staff emails, office hours, and the Teams and Zoom links appear only on
+     geog455.org, behind the sign-in. -->
+::: {.content-visible when-profile="geog455"}
+| Who | Email | Office hours | Where |
+|:--|:--|:--|:--|
+| **Dr. David Parr**, instructor | <daveparr@unc.edu> | Mondays, 10–11am | 317B Carolina Hall |
+| | | Tuesdays, 4–5pm | [Zoom](https://unc.zoom.us/my/daveparr) |
+| | | Wednesdays, 1:30–2:30pm | 317B Carolina Hall |
+
+You can also message Dr. Parr on [Teams](https://teams.microsoft.com/l/chat/0/0?users=daveparr@ad.unc.edu).
+:::
+
+::: {.content-hidden when-profile="geog455"}
+Course staff, their emails, and office hours are listed on Canvas.
+:::
+
+Free peer tutoring is also available from the [UNC Learning Center](https://learningcenter.unc.edu/appointment-peer-tutoring/).
+
+## Class meetings
+
+| Section | Meets | Where |
+|:--|:--|:--|
+| 001 | Mondays, Wednesdays, and Fridays, 9:05–9:55am | Carolina Hall 322 |
+| Final exam | Friday, December 4, 12–3pm | Carolina Hall 322 (our classroom) |
+
+Submit assignments, find readings, and more on **Canvas**.
+
+::: {.content-visible when-profile="geog455"}
+Our discussion board is the [Microsoft Teams GEOG 455 Fall Cartography (Parr)](https://teams.microsoft.com/l/team/19%3AH0wkuPZAJhtifB4DAsnaJ7BQeJ2nQtsQjeGWD11jMd41%40thread.tacv2/conversations?groupId=df303023-b5f1-4c37-a010-89587034d645&tenantId=58b3d54f-16c9-42d3-af08-1fcabd095666) team.
+:::
+
+## Units and modules
+
+<!-- Add links to textbook chapters in the last column as chapters are
+     written, e.g. [Chapter 1](chapters/map-purpose-and-data.qmd). -->
+
+| Unit | Module or project | In the textbook |
+|:--|:--|:--|
+| [1. The Science of Cartography](units/unit-1.qmd) | Module 1: Map Purpose and Data | Coming soon |
+| | Module 2: Map Types and Measures | Coming soon |
+| | Module 3: Cartographic Variables | Coming soon |
+| | Project 1: Building a Data Map | |
+| [2. The Art of Cartography](units/unit-2.qmd) | Module 4: Colors, Shading, and Symbols | Coming soon |
+| | Module 5: Balance, Aesthetics, Labels and Type | Coming soon |
+| | Project 2: Building a Local Map | |
+| [3. Geovisualization](units/unit-3.qmd) | Module 6: Infographics | Coming soon |
+| | Module 7: Dashboards | Coming soon |
+| | Project 3: Final Cartography Project | |
+
+## Class schedule
+
+| Date | What's happening |
+|:--|:--|
+| Monday, August 17 | First day of class |
+| Monday, September 7 | Labor Day holiday, **no class** |
+| Monday, September 21 | Wellness Day, **no class** |
+| Friday, September 25 | Project 1 presentations in class |
+| Wednesday, September 30 | Midterm exam in class |
+| Friday, October 2 | Dr. Parr at the North Carolina Arc Users Group conference, **no class** |
+| Friday, October 16 | Fall Break, **no class** |
+| To be announced | Project 2 presentations in class |
+| Wednesday, November 18 | GIS Day |
+| Wednesday, November 25 | Thanksgiving, **no class** |
+| Friday, November 27 | Thanksgiving, **no class** |
+| Wednesday, December 2 | Project 3 presentations in class; last day of class |
+| Friday, December 4 | Final exam, 12–3pm |
+
+## Assignment and project deadlines
+
+All assignments and projects are submitted on **Canvas**, and every deadline is **11:59pm Eastern Time**. Turn work in early to earn a token, or use tokens to turn it in late or resubmit it (see [Tokens](syllabus.qmd#tokens) in the syllabus).
+
+::: {.grade-deadlines}
+| | Available on Canvas | Turn in early to earn a token | **Due date** | Late: 2 tokens | Late: 4 tokens | Late: 8 tokens (last day for late work) | Last day to resubmit (2 tokens each) |
+|:--|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| **A1** | 8/21 | 8/28 | **9/1** | 9/4 | 9/8 | 9/11 | 9/30 |
+| **A2** | 8/28 | 9/4 | **9/8** | 9/11 | 9/15 | 9/18 | 10/6 |
+| **A3** | 9/4 | 9/11 | **9/15** | 9/18 | 9/22 | 9/25 | 10/13 |
+| **P1** | 9/11 | 9/18 | **9/22** | 9/25 | 9/29 | 10/2 | 10/20 |
+| **A4**✩ | 10/2 | – | **12/2** | – | – | – | – |
+| **A5** | 10/2 | 10/9 | **10/13** | 10/16 | 10/20 | 10/23 | 11/10 |
+| **A6** | 10/9 | 10/16 | **10/20** | 10/23 | 10/27 | 10/30 | 11/17 |
+| **P2** | 10/16 | 10/23 | **11/3** | 11/6 | 11/10 | 11/13 | 12/1 |
+| **A7** | 10/30 | 11/6 | **11/10** | 11/13 | 11/17 | 11/20 | 12/2 |
+| **A8** | 11/6 | 11/14 | **11/17** | 11/20 | 11/24 | 11/27 | 12/2 |
+| **P3** | 11/13 | 11/27 | **12/1** | 12/2 | 12/3 | 12/3 | 12/3 |
+:::
+
+✩ A4 is a map critique and presentation in class. If you choose it, schedule a time to present.
+
+Each late column is the last day (by 11:59pm) to turn the work in at that cost. Work turned in late can't be resubmitted.

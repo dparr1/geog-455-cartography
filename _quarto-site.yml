@@ -1,0 +1,55 @@
+# Full site (default profile): course pages, top menu, and the textbook.
+# Used for geog455.org (`--profile geog455` turns this on too).
+book:
+  # Top menu on every page. Welcome, Syllabus, About, Student services
+  # (sidebar only), and Privacy policy (sidebar and
+  # footer only) are public on geog455.org; every other page asks students to
+  # sign in (see PUBLIC_PAGES in assets/auth-gate.html).
+  navbar:
+    left:
+      - href: index.qmd
+        text: Welcome
+      - href: syllabus.qmd
+        text: Syllabus
+      - href: materials.qmd
+        text: Course resources
+      - href: about.qmd
+        text: About
+      - href: preface.qmd
+        text: Textbook
+
+  chapters:
+    - part: "Course"
+      chapters:
+        - index.qmd
+        - syllabus.qmd
+        - materials.qmd
+        - about.qmd
+        - privacy.qmd
+        - student-services.qmd
+    - preface.qmd
+    # The three units from the syllabus. Their chapters are still being
+    # written, so each unit page stands alone in the sidebar for now; when a
+    # unit's first chapter is ready, turn it into a part, e.g.
+    #   - part: units/unit-1.qmd
+    #     chapters:
+    #       - chapters/map-purpose-and-data.qmd
+    #       - chapters/map-purpose-and-data-quiz.qmd
+    - part: "Textbook"
+      chapters:
+        - units/unit-1.qmd
+        - units/unit-2.qmd
+        - units/unit-3.qmd
+    # Units and chapters go here, each chapter followed by its (unnumbered)
+    # chapter quiz page, and each unit ending with its unit quiz. Add the
+    # same unit and chapter (without the quiz pages) to _quarto-textbook.yml.
+    # Templates for each page are in _templates/. For example:
+    #
+    # - part: units/unit-1.qmd
+    #   chapters:
+    #     - chapters/map-purpose-and-data.qmd
+    #     - chapters/map-purpose-and-data-quiz.qmd
+    #     - units/unit-1-quiz.qmd
+  appendices:
+    - glossary.qmd
+    - references.qmd
