@@ -75,11 +75,12 @@ Nothing to do. Sign-in and question emails go out from `mail.geog215.org`, the s
   `main`, and the books' "Download PDF" links point there:
   https://github.com/dparr1/geog-455-cartography/releases/download/textbook-pdf/Cartography-and-Geovisualization.pdf
 
-### 5. Optional: Google Analytics
+### 5. Google tag (analytics)
 
-Create a GA4 property for geog455.org, then uncomment `google-analytics` in `_quarto-geog455.yml`
-with its measurement ID, and add the Google Analytics row back in `privacy.qmd`. Don't reuse
-GEOG 215's ID.
+geog455.org loads the Google tag `GTM-N54PN37T` (`assets/google-tag.html`, included by the
+`geog455` profile only, so the daveparr.com copy and the PDF don't have it). It is listed in
+`privacy.qmd` under the service providers. To change or remove it, edit that file and the
+`include-in-header` list in `_quarto-geog455.yml`.
 
 ## Site layout
 

@@ -4,6 +4,8 @@
 format:
   html:
     include-in-header:
+      # Google tag (GTM-N54PN37T). geog455.org only.
+      - assets/google-tag.html
       - assets/auth-gate.html
       # Home-screen app: manifest, icons, iPhone tags, offline service worker.
       - assets/pwa-head.html
@@ -16,12 +18,9 @@ format:
       - assets/notifications.html
 
 book:
-  # GA4 for geog455.org only (daveparr.com/cartography/
-  # gets daveparr.com's own tag from that site's build, so this stays out of
-  # the default _quarto.yml). Turned off until GEOG 455 has its own GA4
-  # property: create one at analytics.google.com, then uncomment this line
-  # with its measurement ID. (G-E3QTGKCHDQ is GEOG 215's; don't reuse it.)
-  # google-analytics: "G-XXXXXXXXXX"
+  # Analytics: the Google tag GTM-N54PN37T is added above
+  # (assets/google-tag.html), on geog455.org only. Don't also set Quarto's
+  # google-analytics option, which would count every page view twice.
 
   # Privacy policy link on every page (the sign-in screen links to it too).
   page-footer:
