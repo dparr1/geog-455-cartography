@@ -1,0 +1,13 @@
+---
+title: "Unit 3: Geovisualization"
+---
+
+This unit moves beyond the single static map to infographics and interactive dashboards, where maps sit beside charts, text, and controls to tell a story with data. It ends with Project 3, the final cartography project.
+
+The unit's modules are:
+
+- **Module 6: Infographics**
+- **Module 7: Dashboards**
+- **Project 3: Final Cartography Project**
+
+*Chapters for this unit are being written and will appear here as they are added.*

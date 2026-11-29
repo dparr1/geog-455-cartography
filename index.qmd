@@ -1,0 +1,55 @@
+<!--
+The PDF textbook (`--profile textbook`) has no Welcome page: it opens with
+the Preface instead. (The daveparr.com Action copies preface.qmd over this
+file before rendering, so the sidebar there says "Preface".)
+-->
+::: {.content-visible when-profile="textbook"}
+{{< include preface.qmd >}}
+:::
+
+::: {.content-hidden when-profile="textbook"}
+# Welcome {.unnumbered}
+
+**GEOG 455: Cartography and Geovisualization**\
+University of North Carolina at Chapel Hill · Fall 2026 · Dr. David Parr
+
+![](images/cover-web.jpg){.welcome-cover fig-alt="Cover of the textbook Cartography and Geovisualization, built for GEOG 455, by David Parr. A cheerful green dragon in a beret sits on a stool at an easel, painting a colorful relief map, with a paint palette in one hand, surrounded by framed maps, a globe, a compass rose, a 3D terrain block, and charts."}
+
+Hello and welcome to **Cartography**! This course examines the science and art of mapping and geovisualization. Cartography in today's data-rich world is the powerful practice of translating complex geospatial information into clear, compelling visual narratives. In this course, we will move beyond simply plotting points to explore the core principles of geographic visualization, blending traditional design theory with modern spatial analytics.
+
+I'm here to support you every step of the way. Please feel free to reach out with any questions about the class, or just to chat about the fascinating world of maps and data. My office hours are open, and I encourage every student to stop by at least once during the semester.
+
+*Dr. Parr*
+
+## On this site
+
+| | |
+|:--|:--|
+| [**Syllabus**](syllabus.qmd) | How the course works: learning objectives, specifications grading, tokens, and course policies. |
+| [**Textbook**](preface.qmd) | The course textbook, with self-check questions and a quiz for each chapter. Students sign in with the email on the class list. Also available as a [PDF](Cartography-and-Geovisualization.pdf). |
+| [**Course resources**](materials.qmd) | Course staff and office hours, class meetings, units and modules, the class schedule, and assignment deadlines. Students sign in with the email on the class list. |
+| [**About**](about.qmd) | About the instructor and author. |
+
+<!-- Home-screen app instructions: geog455.org only (assets/pwa-head.html). -->
+::: {.content-visible when-profile="geog455"}
+## Put this site on your phone
+
+You can add this site to your phone's home screen. It then opens full screen with its own GEOG 455 icon, like an app, and pages you've already read work without internet.
+
+- **iPhone or iPad (Safari):** tap **Share**, then **Add to Home Screen**.
+- **Android (Chrome):** tap the **⋮** menu, then **Add to Home screen** or **Install app**.
+
+Sign in inside the app by typing the 6-digit code from the sign-in email (the link in the email opens your web browser instead). Quizzes, polls, and questions still need an internet connection.
+:::
+
+## Course at a glance
+
+- **Meets:** Mondays, Wednesdays, and Fridays, 9:05–9:55am, in Carolina Hall 322
+- **Final exam:** Friday, December 4, 12–3pm, in our classroom
+- **Credit hours:** 3
+- **Prerequisite:** GEOG 370, Geographic Information Science, or equivalent
+- **Gen Ed:** IDEAs in Action, FC-CREATE
+- **Software:** ArcGIS Pro (in our classroom)
+- **Assignments and grades:** on Canvas
+
+:::

@@ -1,0 +1,14 @@
+---
+title: "Unit 1: The Science of Cartography"
+---
+
+This unit treats the map as a scientific instrument. It starts with why a map is being made and what data it rests on, compares the main types of thematic maps and the measures they show, and introduces the cartographic (visual) variables that turn numbers into marks on a page. It ends with Project 1, building a data map.
+
+The unit's modules are:
+
+- **Module 1: Map Purpose and Data**
+- **Module 2: Map Types and Measures**
+- **Module 3: Cartographic Variables**
+- **Project 1: Building a Data Map**
+
+*Chapters for this unit are being written and will appear here as they are added.*

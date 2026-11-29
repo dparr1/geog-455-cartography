@@ -1,0 +1,302 @@
+# Syllabus {.unnumbered}
+
+**GEOG 455: Cartography and Geovisualization**\
+University of North Carolina at Chapel Hill · Fall 2026
+
+<!--
+  From the "Fall 2026 GEOG 455 Course Resources" Google Doc (revision
+  10/13/2026). Dates, office hours, and deadlines are on materials.qmd.
+-->
+
+::: {.callout-note appearance="simple"}
+Dates are subject to change. Changes are announced in class, on Canvas, and on Teams.
+:::
+
+## Instructor
+
+**Dr. David Parr** (please call me Dr. Parr or Professor Parr)\
+**Office:** 317B Carolina Hall\
+**Email:** [daveparr\@unc.edu](mailto:daveparr@unc.edu){.email}\
+**Office hours:** see [Course resources](materials.qmd)
+
+Free peer tutoring is available from the [UNC Learning Center](https://learningcenter.unc.edu/appointment-peer-tutoring/).
+
+## Course essentials
+
+- **Section 001 meets:** Mondays, Wednesdays, and Fridays, 9:05–9:55am, in Carolina Hall 322
+- **Final exam:** Friday, December 4, 12–3pm, in our classroom
+- **Credit hours:** 3
+- **Prerequisite:** GEOG 370, Geographic Information Science, or equivalent
+- **Target audience:** Geospatial Data Science majors, GISc minors, Data Science minors, Data Science BA, Geography majors, and General Education
+- **IDEAs in Action Gen Ed:** FC-CREATE
+- **Instructional format:** In person
+- **Grading status:** Letter grade
+
+## Catalog description
+
+This course focuses on cartographic and visualization concepts and techniques to convey spatial information. Emphasizing the interpretation and production of both static and interactive maps, the course examines how map design impacts the way maps are perceived and used. Students will explore the cognitive and semiotic processes through which we interpret visual information, as well as core components of map design, including visual hierarchy, color, typography, and layout. Students will critique and design basic cartographic products such as dot, choropleth, contour, and proportional symbol maps using Geographic Information Systems (GIS).
+
+## Units and modules
+
+1.  **Unit 1: The Science of Cartography.** Module 1: Map Purpose and Data. Module 2: Map Types and Measures. Module 3: Cartographic Variables. Project 1: Building a Data Map.
+2.  **Unit 2: The Art of Cartography.** Module 4: Colors, Shading, and Symbols. Module 5: Balance, Aesthetics, Labels and Type. Project 2: Building a Local Map.
+3.  **Unit 3: Geovisualization.** Module 6: Infographics. Module 7: Dashboards. Project 3: Final Cartography Project.
+
+The class schedule and every deadline are on the [Course resources](materials.qmd) page.
+
+## Readings
+
+Readings and links to readings are posted on Canvas, as PDFs or links to online pages. The readings include both general reading about maps and data and tutorials with instructions for specific tasks. The expectation is that you read them and can summarize their main points. This site's [textbook](preface.qmd) is being written alongside the course.
+
+## Computers and software
+
+- **Canvas** ([Android](https://play.google.com/store/apps/details?id=com.instructure.candroid&hl=en_US), [Apple](https://apps.apple.com/us/app/canvas-student/id480883488)) is the primary site for assignments, quizzes, exams, and projects. Major announcements, including changes to the syllabus, are made on Canvas and Teams.
+- **Microsoft Teams** ([Android](https://play.google.com/store/apps/details?id=com.microsoft.teams&hl=en_US), [Apple](https://apps.apple.com/us/app/microsoft-teams/id1113153706)) is our discussion board, and where we hold office hours meetings, group chats, questions about assignments, group work, meetings with teaching and lab assistants, and most announcements. Check our Teams class site often! Its link is on Canvas.
+- **[Zoom](https://unc.zoom.us/)** ([Android](https://play.google.com/store/apps/details?id=us.zoom.videomeetings&hl=en_US), [Apple](https://apps.apple.com/us/app/zoom-workplace/id546505307)) for virtual office hours.
+- **[Poll Everywhere](https://pollev.com/drparr)** ([Android](https://play.google.com/store/apps/details?id=com.polleverywhere.mobile&hl=en_US), [Apple](https://apps.apple.com/us/app/poll-everywhere/id893375312)) for in-class discussions, attendance, and tokens.
+- **ArcGIS Pro**, available in our classroom.
+- **[Gradescope](https://www.gradescope.com/)** (optional; [Android](https://play.google.com/store/apps/details?id=com.gradescope.student&hl=en_US&pli=1), [Apple](https://apps.apple.com/us/app/gradescope/id1563280912)) to upload in-class assignments and quizzes.
+- **A pen and pencil.** It's recommended that you bring writing instruments to class!
+
+You'll need a laptop or desktop computer (Mac, Linux, or PC), and optionally a mobile device (Android or Apple).
+
+## Class expectations
+
+Slides are usually posted on Canvas, although not always before class, and some content may only be available during lecture. Check Canvas regularly.
+
+Class sessions consist of lecture, discussion, individual and group exercises, and "free" work time. How much time goes to each varies from session to session, depending on the content.
+
+Active attendance is expected. Being an active participant in the classroom is a privilege and responsibility of each student that includes contributing to class discussion, being present, and engaging in the critical thinking processes of the class.
+
+Students do best when they are actively engaged to develop mastery in the material, have a personal connection to what they are learning, and are socially connected to learning with their peers. Learn the concepts and practices of cartography and geovisualization, but, more importantly, think about how to apply them to your own career path and life goals! Along the way, build relationships with your instructors and classmates.
+
+Like playing the piano, we can talk about cartography and GIS, but you won't improve unless you practice, Practice, PRACTICE! Set aside time each week for the lab assignments. Cartography is not only GIS software: it's a way of thinking about solving problems that is used in many industries, government organizations, non-profits, and educational institutions.
+
+## Grading and evaluation: how this class works
+
+### Philosophy
+
+This course uses an unconventional approach to assessing learning called **specifications grading**. Instead of grading each assignment with points, everything is assessed with the ESRN rubric (below), based on whether you demonstrate the stated learning goals. Assignments are "bundled" into tiers that reflect a hierarchy of learning goals for the course, and your final grade depends on which bundles you satisfactorily complete. Final grades are not the goal of the course; they indicate which learning goals you have shown that you accomplished.
+
+Since this approach is new to most students, Dr. Parr will take however much time is needed to make sure you understand the expectations and are poised to succeed at your desired level. His goal is to help each student reach Satisfactory or higher on every part of the course they take on, and to be transparent about expectations all semester, including the specific expectations for each assignment.
+
+### Learning objectives
+
+Learning objectives describe the skills, knowledge, and abilities you will gain from this class. They are grouped by the final grade you receive by showing mastery of them: a student who earns a higher grade demonstrates mastery of a higher set of objectives.
+
+- Students who do not meet any of the learning objectives receive an **F**.
+- To pass with at least a **D**, students demonstrate the ability to:
+    - Describe key concepts in cartographic design and map interpretation.
+- To pass with at least a **C**, students also demonstrate the ability to:
+    - Explain how cognitive and visual processes influence how people read and understand maps.
+- To pass with at least a **B**, students also demonstrate the ability to:
+    - Evaluate how design choices affect the clarity and interpretation of maps.
+    - Provide and incorporate critique to improve cartographic work.
+- To earn an **A**, students also demonstrate the ability to:
+    - Develop maps that reflect appropriate design choices for their audience and purpose.
+
+### IDEAs in Action Gen Ed learning outcomes (FC-CREATE)
+
+After completing the course, students will be able to:
+
+1.  Compose, design, build, present, or perform a work that is the result of immersion in a creative process using appropriate media, tools, and techniques.
+2.  Explain the roles and influences of creativity, technologies, materials, and design processes in the creation of knowledge, expression, and effective solutions.
+3.  Evaluate their own and others' creative work to demonstrate how critique creates value in creative domains.
+
+Questions you should be able to answer after the course:
+
+- What processes and practices can I use to produce meaningful expression or effective solutions with lasting impact?
+- How does collaboration and teamwork change or enhance the creative process?
+- How does a design strategy affect or enhance the creation and evaluation of a work of value?
+
+### Grading components
+
+Built into this system is a good deal of choice about how much you wish to learn and how hard you want to work to demonstrate and apply that learning. You might decide that passing with a D is enough for your goals, and that is a perfectly appropriate choice worthy of respect, especially if it lets you put your time into other things. If you aim for an A and want to maximize your learning, know that you are taking on that work and challenge, and make sure you are in a personal and academic situation to reach that level of engagement.
+
+Final grades are awarded on these bundles. Every requirement in a row must be met (or bettered) to earn that grade.
+
+::: {.grade-bundles}
+| Final grade | Reflection essay (1 total) | Quizzes (7 total) | Combined in-class exams (2 total) | Assignments scored S or E (8 total) | Absences allowed | Projects scored S or E (3 total) | Projects scored E (3 total) | Presentations (3–4 total) |
+|:--|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| **A** | 1 | 7 | 80% | 7 | 3 | 3 | 2 | 2 |
+| **A-** | 1 | 7 | 75% | 7 | 4 | 3 | 1 | 2 |
+| **B+** | 1 | 6 | 75% | 6✩ | 5 | 2 | 0 | 2 |
+| **B** | 1 | 6 | 70% | 5✩ | 6 | 1 | 0 | 1 |
+| **C+** | 1 | 5 | 65% | 5✩ | 7 | 0 | 0 | 1 |
+| **C** | 1 | 5 | 60% | 4✩ | – | 0 | 0 | 0 |
+| **D** | 1 | 4 | 50% | 0 | – | 0 | 0 | 0 |
+| **F** | 0 | 0 | 0% | 0 | – | 0 | 0 | 0 |
+:::
+
+✩ A Satisfactory Project can be used in place of a Satisfactory Assignment.
+
+Assignments and Projects are assessed on this scale:
+
+- **E** (3 in the Canvas gradebook): Excellent and exemplary work. Mastery of the material.
+- **S** (2): Satisfactory work with some minor errors, omissions, or misunderstandings.
+- **R** (1): Revision needed. The work has major errors, omissions, or misunderstandings.
+- **N** (0): Not assessable. The work is incomplete, incomprehensible, or shows little understanding of the material.
+
+## Course assessment components
+
+| Component | Total |
+|:--|:-:|
+| Quizzes | 7 |
+| Assignments | 8 |
+| Projects | 3 |
+| Exams | 2 |
+| Presentations | 2 |
+| Reflection essay | 1 |
+
+You do not need to complete every component to pass the class. See the grading components above.
+
+### Assignments
+
+Assignments put cartography into practice: they are where you develop your skills. Each is posted on Canvas with detailed instructions and must be submitted on Canvas before its due date and time. Assignments must meet the specifications in the assignment document to count toward your final grade. If your work doesn't meet the specifications, you'll get corrective feedback and a chance to resubmit. **Work turned in late can't be resubmitted.**
+
+Most students need 2 to 4 hours to complete an assignment, but some need longer, and some assignments are longer than others. Scheduling 4 or 5 hours each week should give you enough time. If you finish early, use the extra time to build your skills with the software; the practice will pay off later!
+
+### Projects and presentations
+
+Three projects build on the skills from the assignments. For an A, you need to present at least one of your projects in class (plus another presentation), and at least two of your projects should be Excellent. See each project's instructions for more guidance. Assignment A4 is a map critique presented in class; schedule a time to present if you choose it.
+
+### Quizzes
+
+There are 7 online quizzes, one for each module, on the reading and lecture material. They are untimed, and you may retake a quiz once per day. To pass a quiz, you need 100% correct.
+
+### Exams
+
+There are two exams: a midterm exam covering the first half of the class material, and a final exam during our final exam time. Attendance is mandatory for both. Exceptions are allowed only for University Approved Absences or with the instructor's permission given **before** the exam. Students who miss an exam receive no points for it. The point total for the two exams is combined.
+
+### Feedback
+
+In many college classes, grades and feedback are confused and conflated. Meaningful, timely feedback, designed to improve your ability, is far more useful than a grade. One goal of this grading system is to separate grades from feedback, focus the feedback on what's important, and give you the chance to improve your work.
+
+I aim for a quick turnaround on feedback. To keep it meaningful and timely, I focus on the key ideas, themes, and specifics that will most improve your work, and may not assess every aspect of it, looking instead at the items tied to the assessment's learning objectives. Use that feedback to revise your work or improve future work. If you have questions about specific items, email me or come to office hours.
+
+### Revising work
+
+Learning is a process, and you can't always expect to be perfect the first time. Being able to revise your work (within reason) and improve is a key part of that process. High-stakes learning produces too much stress, so knowing that work that Needs Revision can be resubmitted and made better lessens it.
+
+## Tokens
+
+Since most of the course is assessed on the ESRN rubric, striving for Satisfactory could feel stressful if missing it carries high stakes. To ease that stress, allow flexibility, and, most of all, make the most of every chance to learn, **every student starts the course with 1 virtual token** that can be exchanged for some leniency or a chance to revise. Your tokens are tracked in your Canvas gradebook, and there are lots of chances to earn more.
+
+Tokens are not grades. Apart from attendance, you can't trade tokens in to improve your grade.
+
+You can **earn** tokens by:
+
+- Being in the course: everyone starts with 1 token.
+- Turning in an Assignment or Project early (on or before the Friday before its Tuesday due date).
+- Getting an Excellent on an Assignment or Project.
+- Coming to class and answering questions and participating with Poll Everywhere.
+- At the instructor's discretion: for example, for asking questions or participating in class, bringing in relevant learning activities, or showing cool class-related things.
+
+You can **use** tokens to:
+
+- Turn in an Assignment or Project late, at a cost that grows the later it is (see the [deadlines table](materials.qmd#assignment-and-project-deadlines)).
+- Resubmit an Assignment or Project (2 tokens per resubmission).
+- Replace an absence from class (2 tokens).
+- At the instructor's discretion, such as for poor behavior in extreme circumstances.
+
+### Late (and early) work
+
+You can use tokens to turn in Assignments and Projects late. The longer you wait, the more tokens it costs. Initial submissions aren't accepted after the last late deadline, and resubmissions aren't accepted after the last resubmission date. If you must, turn work in late: it's better than not turning it in. There is no grade penalty for late work; it only costs tokens. And you can **earn** a token by turning work in early!
+
+### Negative tokens
+
+If you have negative tokens at the end of the semester, the assignments that used the most tokens for late work or resubmission won't count toward your final grade. They are removed, starting with the one that used the most tokens, until your balance is zero or positive. If you don't use tokens for late work or resubmission, negative tokens won't affect your final grade.
+
+### Class attendance
+
+Attendance is taken in class with Poll Everywhere. You and your peers learn better when you're present, both physically and mentally, and the class works best when students are here! Class attendance can affect your grade (see *Absences allowed* in the grading table). If you miss class for any reason, you are still responsible for the material covered, including lecture, discussions, assessments, and assignment requirements. Reach out to your classmates for details on what you missed.
+
+## Top Student Award
+
+Grades are one measure, often imperfect, of your work in the class. Learning isn't about grades: it's about building knowledge, skills, relationships, and capabilities that will serve you well in the future. These principles are useful for thinking about how to learn:
+
+- **Learning is more important than grades.** Grades are, at best, an indicator of your work in a course. Learning is a lifelong process of growth and understanding.
+- **Process is more important than product.** There is no perfection. A true student works to improve the process of work, not just the outcome.
+- **Curiosity is more important than content.** Facts, and the truths they embody, are important, but a willingness to be curious, to ask meaningful, deep, powerful questions, matters slightly more. *Why* is the most important letter in the alphabet.
+- **Collaboration is more important than individual effort.** The greatest purpose is to help others, and the more you work to make others stronger, the stronger you become. Reach out to your faculty and your peers!
+
+The student who most embodies these principles of learning, process, curiosity, and collaboration will be named **Top Student** in the class. Grades don't decide it: it could be any student.
+
+## Frequently asked questions
+
+**I'm not really a computer person...**\
+That's not really a question, but I hear it a lot from students who are nervous about the class. Chances are you're not giving yourself enough credit: 99.9% of students can do the work in this class if they stick with it. You can do it! Ask questions, get help when you need it, and keep trying.
+
+**Is it okay to visit office hours?**\
+Yes! For any reason. Stop by to ask about class, jobs, life, or just to chat. Or just nerd out.
+
+**What if I almost meet the requirements for the next grade bundle, like everything for a B but one Assignment?**\
+Then you've earned a C! Nothing wrong with that. In some cases I may consider a +/- grade (a C+ here), but don't count on it. The specifications are there for a reason.
+
+**Can I really pick my grade and the work I want to do? Do I really not need to do everything?**\
+Yes! As long as your work is Satisfactory or Excellent by the assignment's specifications, you're in good shape. If you're motivated for an A, you'll learn and do more. There's no reason anyone should fail this class, and those who want to learn the most can work toward an A.
+
+## Course policies
+
+### Behavior
+
+Respect your peers, your instructor (me, a substitute, or a guest), and yourself. Interact respectfully with your classmates and with me, and when working in groups, respect the time and thoughts of every person in the group.
+
+Respect your own thoughts and skills, too. Working with GIS in cartography, it is easy to get confused and frustrated, but confusion is often a sign of deep thought as you make sense of the material. Negative and insulting language about your own abilities will not be tolerated. Any time you feel disrespected, or think you might have to act in a way that could seem disrespectful, talk to me about it.
+
+### Late policy
+
+The deadline for assignments is 11:59pm Eastern Time, in the right assignment upload on Canvas. If you turn work in late for any reason (a poor internet connection, the wrong submission site, Canvas issues, and so on), it is late. The token policy is there to give you flexibility. If you run out of tokens, late work won't count toward your final grade.
+
+### Communication
+
+Not everyone communicates the same way: some people are comfortable with slang or text, others are more formal; some like long emails, others brief and crisp ones. With college instructors, teaching assistants, and peers, it's best to start with formal, direct communication, then adjust once you know how the other person likes to communicate, erring on the side of caution. Personally, I like casual and direct communication. Say what you need to say, and put the most important point first: the longer your email, the less likely I'll read all of it. Be kind and be brief! Please address your instructor as **Dr. Parr** or **Professor Parr**.
+
+### Extenuating circumstances
+
+Life can be difficult at times, and most college students go through a hard semester. I'm on your side, and I want you to succeed. If something is keeping you from doing your best work, schedule an office hours visit and talk to me.
+
+### Artificial intelligence (AI)
+
+Carolina students are expected to follow these AI guidelines:
+
+1.  **AI should help you think, not think for you.** In this course, don't use AI unless an assignment's or project's guidelines say you may. Never use AI on an exam or quiz.
+2.  **Engage responsibly with AI.** Evaluate AI output for bias, limitations, inaccuracies, false output, and ethical implications. Don't put personal or confidential data into these tools.
+3.  **Use of AI must be open and documented.** When an assignment allows it, declare, explain, and cite any use of AI in your work using applicable standards (such as APA, MLA, or course guidelines). You are 100% responsible for your final product.
+4.  **Follow this syllabus's AI guidelines.** If you're unsure, ask me. This guidance would be referenced if an issue were referred to Student Conduct for alleged academic misconduct.
+
+### Code of conduct
+
+All students are expected to follow University policy and the UNC Student Code of Conduct, including its policies on academic integrity. Read more at [studentconduct.unc.edu](https://studentconduct.unc.edu/). What counts as cheating can change from one activity to another: collaboration may be encouraged on an assignment but be cheating on an exam. Follow the guidelines for each activity, and ask if you're unsure. Don't be a cheater!
+
+### University class attendance policy
+
+As stated in the University's [Class Attendance Policy](https://catalog.unc.edu/policies-procedures/attendance-grading-examination/#text), no right or privilege exists that permits a student to be absent from any class meetings, except for these University Approved Absences:
+
+1.  Authorized University activities. The [University Approved Absence Office (UAAO)](https://uaao.unc.edu/) has information and [FAQs for students](https://uaao.unc.edu/faqs-for-students/).
+2.  Disability, religious observance, pregnancy, or short-term military service, as required by law and approved by the [University Compliance Office](https://eoc.unc.edu/what-we-do/accommodations/), or for short-term military service, the Dean of Students.
+3.  A significant health condition and/or personal or family emergency, as approved by the [Office of the Dean of Students](https://odos.unc.edu/), [Gender Violence Service Coordinators](https://gvsc.unc.edu/), and/or the [University Compliance Office](https://eoc.unc.edu/what-we-do/accommodations/).
+
+### Acceptable use
+
+By attending UNC-Chapel Hill, you agree to follow University policies on the acceptable use of IT systems and services. The Acceptable Use Policy sets the expectation that you use the University's technology responsibly, consistent with its mission, including protecting the privacy of class participants and respecting others' intellectual property. See the full [Information Technology Acceptable Use Policy](https://policies.unc.edu/TDClient/2833/Portal/KB/ArticleDet?ID=131247) and [Safe Computing at UNC](https://safecomputing.unc.edu/).
+
+### Data security and privacy
+
+UNC-Chapel Hill is committed to transparency as a state institution, to protecting certain types of information, and to using the information it collects only for appropriate purposes. See the [UNC-Chapel Hill Privacy Statement](https://www.unc.edu/about/privacy-statement/). The tools in Canvas, such as the discussion forum, assignments, mailbox, gradebook, and quizzes, share FERPA-protected information privately between instructors and individual students.
+
+### Grade appeals
+
+If you have concerns about grading, or think you have received an incorrect grade, talk with me as soon as possible. If we can't resolve the issue, you may talk to the Geography department's director of undergraduate studies or department chair.
+
+### Syllabus changes
+
+The instructor reserves the right to make changes to the syllabus, including project due dates and test dates. Changes will be announced as early as possible.
+
+### Required statement
+
+This course engages diverse scholarly perspectives to develop critical thinking, analysis, and debate, and inclusion of a reading does not imply endorsement.
+
+## Services and student support
+
+For student services like accommodations, counseling, the Learning Center, the Writing Center, and other resources on campus, see the [Student Services](student-services.qmd) page.
