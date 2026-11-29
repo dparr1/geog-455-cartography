@@ -1,12 +1,17 @@
 <!--
-  Google tag (GTM-N54PN37T), geog455.org only: added to every page's <head>
-  by the `geog455` profile (_quarto-geog455.yml). The public daveparr.com
-  copy and the PDF don't load it. Listed in privacy.qmd under "Service
-  providers".
+  Google tag, geog455.org only: added to every page's <head> by the
+  `geog455` profile (_quarto-geog455.yml). The public daveparr.com copy and
+  the PDF don't load it. Listed in privacy.qmd under "Service providers".
+  - GTM-N54PN37T: the Google Tag Manager container.
+  - G-0P8JBM51FT: the GA4 measurement ID (Google Analytics for geog455.org).
+  If the GTM container also sends page views to G-0P8JBM51FT, remove the
+  gtag('config', ...) line below so each page view is counted once.
 -->
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N54PN37T"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0P8JBM51FT"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  gtag('config', 'G-0P8JBM51FT');
 </script>

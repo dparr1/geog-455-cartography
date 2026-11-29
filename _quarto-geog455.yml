@@ -4,7 +4,7 @@
 format:
   html:
     include-in-header:
-      # Google tag (GTM-N54PN37T). geog455.org only.
+      # Google tag (GTM-N54PN37T) and GA4 (G-0P8JBM51FT). geog455.org only.
       - assets/google-tag.html
       - assets/auth-gate.html
       # Home-screen app: manifest, icons, iPhone tags, offline service worker.
@@ -18,7 +18,7 @@ format:
       - assets/notifications.html
 
 book:
-  # Analytics: the Google tag GTM-N54PN37T is added above
+  # Analytics: the Google tag GTM-N54PN37T and GA4 G-0P8JBM51FT are added above
   # (assets/google-tag.html), on geog455.org only. Don't also set Quarto's
   # google-analytics option, which would count every page view twice.
 

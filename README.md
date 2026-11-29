@@ -77,7 +77,7 @@ Nothing to do. Sign-in and question emails go out from `mail.geog215.org`, the s
 
 ### 5. Google tag (analytics)
 
-geog455.org loads the Google tag `GTM-N54PN37T` (`assets/google-tag.html`, included by the
+geog455.org loads the Google tag `GTM-N54PN37T` and GA4 `G-0P8JBM51FT` (`assets/google-tag.html`, included by the
 `geog455` profile only, so the daveparr.com copy and the PDF don't have it). It is listed in
 `privacy.qmd` under the service providers. To change or remove it, edit that file and the
 `include-in-header` list in `_quarto-geog455.yml`.
