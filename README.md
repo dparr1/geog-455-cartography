@@ -174,9 +174,10 @@ Readers get:
   never cached. `assets/pwa-head.html` links them in (geog455 profile only), and the Cloudflare build
   copies them to the site root. After changing the cover, rerun `python3 scripts/make-splash.py` and
   `python3 scripts/make-icons.py path/to/AtkinsonHyperlegibleNext-ExtraBold.ttf`.
-- **Colors.** UNC Navy, from the cover's title lettering, with Ginkgo and Carolina Blue accents
-  (`assets/unc-colors.scss`), so the site looks different from GEOG 215 (Bolin Creek), GEOG 370
-  (Piedmont Pine) and GEOG 491 (Mountain Dusk).
+- **Colors.** The official UNC palette from https://identity.unc.edu/brand/color/
+  (`assets/unc-colors.scss`): an Old East top menu with Navy text over a Carolina Blue line, Navy
+  headings and buttons, and a Cloud sidebar, so the site looks different from GEOG 215 (Bolin
+  Creek), GEOG 370 (Piedmont Pine) and GEOG 491 (Mountain Dusk).
 
 ## Repository layout
 
@@ -223,8 +224,8 @@ merging publishes both sites.
 
 **November 29, 2026: the site is set up.** The structure, styling, build and deploy setup, sign-in,
 progress tracking, quizzes, questions, polls, glossary, references, admin page and home-screen app
-are copied from the GEOG 491 textbook (itself built from GEOG 370's and GEOG 215's), with a Navy
-look and app icons and loading screens made from the new cover. GEOG 491's sample chapter, quiz,
+are copied from the GEOG 491 textbook (itself built from GEOG 370's and GEOG 215's), with an Old East
+and UNC Navy look and app icons and loading screens made from the new cover. GEOG 491's sample chapter, quiz,
 figures, glossary terms and references are removed. The Welcome, Syllabus and Course resources pages
 are filled in from the Fall 2026 GEOG 455 Course Resources doc, and the three units from the
 syllabus have placeholder pages.
